@@ -1,0 +1,104 @@
+Initialized WSL and installed Ubuntu, worked through commands:
+Connected to SSH using the command ssh bandit0@bandit.labs.overthewire.org -p 2220
+Password already provided for level 0 -- bandit0 
+
+Level 0->1:
+
+Used the previous given password for entering level 0 which is "bandit0"
+"ls":File named readme
+"cd":loacating through the directory
+"cat filename":Displaying the contents in the filename
+Password(1)-- 6y2kwnwK6grgvwvpvLaa2T1cpFEKOhNR
+used "exit" to come out of the game
+
+Level 1->2:
+
+Used the previous given password for entering level 1 which is "6y2kwnwK6grgvwvpvLaa2T1cpFEKOhNR"
+"ls":File named "-"
+"cd":loacating through the directory
+"cat ./filename":Displaying the contents in the filename as using "-" causes linux to interpret it as a command
+Password(2)-- PK8fYLZg2hnHSz83plBL1iEPKdD3QToB
+used "exit" to come out of the game
+
+Level 2->3:
+Used the previous given password for entering level 2 which is "6y2kwnwK6grgvwvpvLaa2T1cpFEKOhNR"
+"ls":File named "--spaces in this filename"
+"cd":loacating through the directory
+"cat ./--"spaces in this filename"--:Displaying the contents in the filename as using "-" causes linux to interpret it as a command (cat ./--"file name with spaces"--)
+Password(3)-- 7ZZ2LFrykP2zEyvBl4m3clcL7tGYJPME
+used "exit" to come out of the game
+
+Level 3->4:
+
+Used the previous given password for entering level 3 which is "7ZZ2LFrykP2zEyvBl4m3clcL7tGYJPME"
+"ls":gets a directory "inhere" with no contents visible so opted to search for hidden files
+"ls -la":Got the file ...Hidden-From-You
+"cat ..Hidden-From-You":Retrieved the password
+Password(4)-- xzTXq1rDJQVVAzdv5cHq1TQytTWufAMq
+used "exit" to come out of the game
+
+Level 4->5:
+
+Used the previous given password for entering level 4 which is "xzTXq1rDJQVVAzdv5cHq1TQytTWufAMq"
+"ls":gets a directory "inhere" with 10 files numbered ad 00-09
+"file ./*":Gives the the type of data all the files respectively hold
+"cat ./-file07":Retrieved the password
+Password(5)-- 6C7h9GD8M6ai5nr7wo1RonrzFjj9yIrG
+used "exit" to come out of the game
+
+Level 5->6:
+
+Used the previous given password for entering level 5 which is "6C7h9GD8M6ai5nr7wo1RonrzFjj9yIrG"
+"ls":gets a directory "inhere" with 18 directories numbered ad 00-17
+"find / -size 1033c 2>/dev/null": Used to find the actual directory with filw which contains data this command solely find the file with data of 1033 bytes limitation while directing the standard error to the linux void where it is discarded.
+"cd":Changed directory to maybehere07
+"cat":Read the file "-file2" and got the password
+Password(6): "pXa26xhMWaC2SvDotA4r9EgZkulOeSBW"
+used "exit" to come out of the game
+
+Level 6->7:
+
+Used the previous given password for entering level 6 which is "pXa26xhMWaC2SvDotA4r9EgZkulOeSBW"
+"ls -la":Got the hidden files
+"find / -group bandit6 -user bandit7 -size 33c 2>/dev/null": Finding through the paramenters that the group is bandit6 and the user is bandit 7 and searching for the file with size 33 bytes
+"cat /var/lib/dpkg/info/bandit7.password":Retrieving the password from the file
+Password(7)-- Bmnnvf82KzQlfxgAI2d1zYbr1u9pr3E3
+used "exit" to come out of the game
+
+Level 7->8:
+
+Used the previous given password for entering level 7 which is "Bmnnvf82KzQlfxgAI2d1zYbr1u9pr3E3"
+"ls":Got data.txt
+"cat data.txt | grep "millionth":Retrieving the password from the file where there is word before the password which is "millionth"
+Password(8)-- "VR1ljMayciFxbnUokuQmJFw6QC9VKtub"
+used "exit" to come out of the game
+
+Level 8->9:
+
+Used the previous given password for entering level 8 which is "VR1ljMayciFxbnUokuQmJFw6QC9VKtub"
+"ls":Got data.txt
+"cat data.txt | sort | uniq -u":Retrieving the password from the file where the line is the only one in the whole file which is first sorted and taken out using "uniq -u" command
+Password(9)-- "EjmOSvuAu7sGAHqHVcBDPirRe9T03kxl"
+used "exit" to come out of the game
+
+Level 9->10:
+
+Used the previous given password for entering level 9 which is "EjmOSvuAu7sGAHqHVcBDPirRe9T03kxl"
+"ls":Got data.txt
+"string data.txt | grep "=="":Used to find string in "data.txt" where there are several "==" preceeding the password or the string
+Password(10)-- "B0s2khmbT9u0geKuOoVGW3JZKhndE3BG"
+used "exit" to come out of the game
+
+
+
+
+
+
+GIT TOKEN : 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
+
+
+
+
+
+
+
